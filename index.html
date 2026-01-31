@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Portfolio</title>
+
+ <link rel="stylesheet" href="style.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png"/>
+  </div>
+  <nav>
+    <ul id="navLinks">
+      <li><a href="#Home">Home</a></li>
+      <li><a href="#Skills">Skill</a></li>
+      <li><a href="#Projects">Project</a></li>
+      <li><a href="#Contacts">Contact</a></li>
+    </ul>
+    <div class="menu" id="menuBtn"><i class="fas fa-bars"></i></div>
+  </nav>
+</header>
+
+<section class="hero" id="Home">
+ <div class="hero-img">
+  <div class="ring ring-one"></div>
+  <div class="ring ring-two"></div>
+  <img src="mp.jpeg" alt="Profile">
+</div>
+
+  <div class="hero-content">
+    <h4 class="fade">Hello, Myself</h4>
+    <h1 class="fade delay1">MADHUSMITA PRADHAN</h1>
+    <h3 class="fade delay2">And I'm a
+      <span style="--i:3;" data-text="Frontend Developer">Frontend Developer</span>
+      <span style="--i:2;"data-text="Ui Ux Designer"> Ui Ux Designer</span>
+      <span style="--i:1;" data-text="Java Developer">Java Developer</span>
+      
+    </h3>
+
+    <p class="fade delay2">
+      A passionate developer focused on creating responsive, user-friendly, and visually appealing web applications
+    </p>
+
+    <div class="social fade delay3">
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div><br>
+
+    <a href="Madhusmita Pradhan ..docx" style="text-decoration: none;" class="btn fade delay3" download>
+  Download CV
+</a>
+
+  </div>
+</section>
+<section id="Skills">
+  <h2 class="section-title">My Skills</h2>
+
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <div class="skill-header">
+        <i class="fab fa-html5"></i>
+        <span>HTML</span>
+      </div>
+      <div class="progress-bar">
+        <span style="width: 90%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-header">
+        <i class="fab fa-css3-alt"></i>
+        <span>CSS</span>
+      </div>
+      <div class="progress-bar">
+        <span style="width: 85%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-header">
+        <i class="fab fa-js"></i>
+        <span>JavaScript</span>
+      </div>
+      <div class="progress-bar">
+        <span style="width: 75%"></span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-header">
+        <i class="fab fa-java"></i>
+        <span>Java</span>
+      </div>
+      <div class="progress-bar">
+        <span style="width: 70%"></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section  id="Projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="project-container">
+    <div class="project-card">
+      <h3>Library Management System</h3>
+      <p>Console-based Java project to manage books (Add, Issue, Return, Search).</p>
+      
+    </div>
+
+    <div class="project-card">
+      <h3>Toon Flyer</h3>
+      <p>Toon Flyer is a cartoon-style arcade game UI/UX design project using Unity.
+It focuses on colorful visuals, smooth gameplay flow, and intuitive controls.
+The design includes Home, Gameplay, Pause, and Game Over screens.
+Built to deliver a fun, engaging, and responsive user experience.</p>
+    </div>
+     <div class="project-card">
+      <h3>Online Quizz Application</h3>
+      <p>Concept Used file Handling ,oops,Collection create quizzes with multiple-choice questions, score calculation and user performance report</p>
+      
+    </div>
+  </div>
+</section>
+
+<section id="Contacts" class="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <p class="contact-subtitle">Feel free to reach out for collaborations or just a friendly hello!</p>
+  
+  <div class="contact-wrapper">
+
+    <div class="contact-info">
+      <div class="info-card">
+        <i class="fas fa-envelope"></i>
+        <h4>Email</h4>
+        <p>pradhanmadhusmita925@gmail.com</p>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-phone"></i>
+        <h4>Phone</h4>
+        <p>+91 6372665513</p>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <h4>Location</h4>
+        <p>Bhubaneswar, Odisha</p>
+      </div>
+    </div>
+
+    <form class="contact-form">
+      <div class="input-group">
+        <input type="text" name="name" required>
+        <label>Name</label>
+      </div>
+      <div class="input-group">
+        <input type="email" name="email" required>
+        <label>Email</label>
+      </div>
+      <div class="input-group">
+        <textarea name="message" rows="5" required></textarea>
+        <label>Message</label>
+      </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
